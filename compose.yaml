@@ -1,0 +1,19 @@
+services:
+  api:
+    build:
+      context: .
+    environment:
+      DB_PATH: /data/customer.sqlite
+      API_KEYS_PATH: /run/secrets/api-keys.json
+      LISTEN_ADDR: :8080
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./customer.sqlite:/data/customer.sqlite:ro
+      - ./api-keys.json:/run/secrets/api-keys.json:ro
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

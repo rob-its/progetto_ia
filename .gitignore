@@ -1,0 +1,5 @@
+/data/
+/secrets/
+/api-keys.json
+/customer.sqlite
+/readonly-api
