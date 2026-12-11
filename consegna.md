@@ -14,6 +14,7 @@ creare un'infrastruttura che abbia un core che gestisce il login e i plugin.
 senza login non si vede niente. non è un servizio pubblico.
 il login ha 2 utenti: user normale per vedere il contenuto, admin (noi) per gestire i plugin per i vari clienti.
 il core deve stabilire delle regole che i plugin devono rispettare.
+i plugin usano un sdk per comunicare con il core.
 il plugin è un'interfaccia web che fa chiamate all'api di cui sopra e riceve i dati.
 l'obiettivo è avere n plugin che fanno n cose diverse man con un unico login per ciascun cliente.
 non tutti i clienti hanno gli stessi plugin attivi.
