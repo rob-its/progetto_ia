@@ -3,3 +3,14 @@
 **/api-keys.json
 **/customer.sqlite
 **/readonly-api
+node_modules/
+**/node_modules/
+**/dist/
+**/web-dist/
+**/*.sqlite
+**/*.sqlite-*
+**/.env
+**/.env.*
+!**/.env.example
+**/artifacts/
+**/*.js.map

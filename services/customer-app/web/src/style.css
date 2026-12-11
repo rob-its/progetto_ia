@@ -1,0 +1,52 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #17251f;
+  background: #f5f7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+.loading { min-height: 100vh; display: grid; place-items: center; color: #6f7d75; }
+.signin-shell { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 50% 40%, #edf5ef, #f8faf8 55%); }
+.signin-card { width: min(100%, 410px); padding: 42px; background: #fff; border: 1px solid #e7ece8; border-radius: 18px; box-shadow: 0 20px 70px #263e2b12; }
+.eyebrow { color: #698776; font-size: 10px; font-weight: 700; letter-spacing: .15em; }
+h1 { margin: 9px 0 8px; font-family: "Segoe UI", sans-serif; font-size: 29px; letter-spacing: -.04em; }
+.signin-card p { margin: 0 0 30px; color: #77827a; font-size: 14px; }
+.signin-card label { display: block; margin: 18px 0 7px; color: #47574d; font-size: 12px; font-weight: 600; }
+.signin-card input { width: 100%; padding: 12px 13px; border: 1px solid #dfe6e1; border-radius: 8px; outline: none; }
+.signin-card input:focus { border-color: #42885e; box-shadow: 0 0 0 3px #42885e18; }
+.signin-card button { width: 100%; margin-top: 24px; padding: 12px; border: 0; border-radius: 8px; background: #215b3b; color: #fff; font-weight: 600; }
+.notice { margin-top: 14px; color: #a34235; font-size: 13px; }
+.workspace { display: flex; min-height: 100vh; }
+.sidebar { width: 250px; display: flex; flex-direction: column; padding: 21px 14px 14px; color: #d7e5dc; background: #173a2a; }
+.brand { display: flex; gap: 10px; align-items: center; padding: 3px 8px 34px; font: 700 13px "Segoe UI", sans-serif; color: #fff; }
+.brand-mark { display: grid; width: 27px; height: 27px; place-items: center; border-radius: 8px; background: #b6d6c0; color: #173a2a; }
+.nav-label { padding: 0 10px 11px; color: #90ad9a; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.nav-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px; border: 0; border-radius: 7px; color: #d7e5dc; background: transparent; text-align: left; font-size: 12px; }
+.nav-item:hover, .nav-item.selected { color: white; background: #ffffff19; }
+.plugin-dot { width: 7px; height: 7px; border-radius: 100%; background: #91c9a0; }
+.empty-sidebar { padding: 0 10px; color: #a6bbad; font-size: 11px; line-height: 1.6; }
+.account { display: flex; align-items: center; gap: 9px; margin-top: auto; padding: 15px 6px 4px; border-top: 1px solid #ffffff20; }
+.avatar { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; color: #173a2a; background: #c6dfcd; font-size: 11px; font-weight: 700; }
+.account-name { flex: 1; overflow: hidden; color: white; font-size: 11px; text-overflow: ellipsis; }
+.signout { border: 0; color: #bad0c1; background: transparent; }
+.content { flex: 1; min-width: 0; }
+.topbar { height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 0 34px; border-bottom: 1px solid #e9eeea; background: #fff; color: #718078; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.secure-label { color: #688271; font-size: 11px; font-weight: 500; letter-spacing: 0; }
+.plugin-panel { max-width: 1180px; margin: 0 auto; padding: 34px; }
+.plugin-heading { display: flex; align-items: center; justify-content: space-between; padding-bottom: 22px; }
+.plugin-heading h1 { font-size: 25px; }
+.version { padding: 6px 9px; border-radius: 20px; color: #63776b; background: #e9f1eb; font-size: 10px; }
+.plugin-panel iframe { width: 100%; min-height: 560px; border: 1px solid #e2e9e3; border-radius: 12px; background: white; }
+.welcome { max-width: 520px; margin: 15vh auto; padding: 0 24px; text-align: center; }
+.welcome-icon { display: grid; width: 52px; height: 52px; margin: 0 auto 23px; place-items: center; border-radius: 16px; color: #2b7049; background: #e3f0e6; font-size: 25px; }
+.welcome p { color: #7d8981; font-size: 14px; line-height: 1.6; }
+@media (max-width: 700px) {
+  .sidebar { width: 190px; }
+  .plugin-panel { padding: 20px 14px; }
+  .topbar { padding: 0 18px; }
+}

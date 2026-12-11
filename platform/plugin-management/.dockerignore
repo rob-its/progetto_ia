@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+**/node_modules
+**/dist
+**/web-dist
+**/data
+**/secrets
+**/*.sqlite
+**/*.sqlite-*
+**/*.js.map

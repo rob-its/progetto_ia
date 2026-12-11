@@ -1,0 +1,28 @@
+{
+  "name": "progetto-ia-workspaces",
+  "private": true,
+  "workspaces": [
+    "services/customer-app",
+    "platform/plugin-management",
+    "packages/plugin-sdk",
+    "packages/reference-plugin"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "allowScripts": {
+    "argon2@0.44.0": true,
+    "better-sqlite3@12.11.1": true,
+    "esbuild@0.25.12": true
+  }
+}

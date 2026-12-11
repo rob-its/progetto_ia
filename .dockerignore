@@ -1,0 +1,14 @@
+.git
+.gitignore
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules
+**/dist
+**/web-dist
+**/data
+**/secrets
+**/artifacts
+**/*.sqlite
+**/*.sqlite-*
+**/*.js.map
