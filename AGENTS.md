@@ -2,9 +2,11 @@
 
 ## Scope and design
 
-- This project is a backend-to-backend, read-only REST API over one customer's SQLite database.
-- Keep API access resource-oriented and fixed to the documented resources. Never accept or execute SQL supplied by a caller.
-- Every API endpoint must require a valid API key. The API has no customer login, users, or roles.
+- This repository has three component boundaries: a per-customer data API, a per-customer application (core/login and plugin host), and a central plugin management platform. See the root README for current implementation status.
+- Keep each runnable component in its own directory with its own build and deployment configuration. Do not mix the central platform with per-customer runtime code.
+- The customer data API is a backend-to-backend, read-only REST API over one customer's SQLite database.
+- Keep API access resource-oriented and fixed to documented resources. Never accept or execute SQL supplied by a caller.
+- Every customer data API endpoint must require a valid API key. That API has no customer login, users, or roles.
 - Keep the business database read-only at both the SQLite connection and query levels.
 - Ask before changing the approved Go, SQLite, authentication, or container architecture, or adding dependencies.
 
@@ -14,7 +16,7 @@
 - Keep database values parameterized. Validate filters, IDs, pagination, and API-key configuration at the boundary.
 - Never log API keys or commit secrets, customer databases, or generated key files.
 - Add focused tests for behavior and security boundaries introduced by changes.
-- Run `gofmt -w` on changed Go files and `go test ./...` before considering Go changes complete.
+- For Go components, run `gofmt -w` on changed Go files and run `go test ./...` from the component's module directory before considering Go changes complete.
 
 ## Containers
 
